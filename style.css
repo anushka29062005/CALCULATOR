@@ -23,18 +23,26 @@ input[type="button"]{
     border:none;
 }
 @media (max-width: 600px) {
+    table {
+        width: 95%;       
+        margin: 5px auto; 
+    }
     input[type="text"] {
-        padding: 10px 15px;
-        font-size: 16px;
+        font-size: 14px;    
+        padding: 8px 10px;   
+        height: auto;        
     }
     input[type="button"] {
-        padding: 10px 15px;
-        font-size: 16px;
+        font-size: 14px;    
+        padding: 8px 10px;   
+        height: auto;
     }
-    table {
-        width: 95%;
+    table, td, input {
+        box-sizing: border-box; 
     }
 }
+
+
 
 
 
