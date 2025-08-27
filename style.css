@@ -22,4 +22,13 @@ input[type="button"]{
     font-size: 24px;
     border:none;
 }
+@media (max-width: 600px){
+    input[type="text"]{
+        font-size:14px;
+    }
+    input[type="button"]{
+        font-size:14px;
+    }
+}
+
 
