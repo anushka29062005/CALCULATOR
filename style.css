@@ -22,16 +22,20 @@ input[type="button"]{
     font-size: 24px;
     border:none;
 }
-@media (max-width: 600px){
-    input[type="text"]{
-        padding:10px 15px;
-        font-size:14px;
+@media (max-width: 600px) {
+    input[type="text"] {
+        padding: 10px 15px;
+        font-size: 16px;
     }
-    input[type="button"]{
-        padding:10px 20px;
-        font-size:14px;
+    input[type="button"] {
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+    table {
+        width: 95%;
     }
 }
+
 
 
 
